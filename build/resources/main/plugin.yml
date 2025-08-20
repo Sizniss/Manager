@@ -1,0 +1,19 @@
+name: Manager
+version: '1.0.0'
+main: kr.sizniss.manager.Manager
+api-version: '1.21'
+authors: [ S_Sasisa ]
+description: Minecraft Sizniss server management plugin
+commands:
+  chatop:
+  gm:
+  heal:
+  health:
+  kickall:
+  maxhealth:
+  tpall:
+  unban:
+  vanish:
+    aliases: [ev]
+  whisper:
+    aliases: [w, m, 귓속말, 귓]
